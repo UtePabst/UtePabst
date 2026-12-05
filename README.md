@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=N7%2Fp3n1K1%2F2k5%2F8%2F7P%2FP7%2F8%2F8%20b%20-%20-%200%2049&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=8%2F8%2F2r5%2F4p1p1%2F2P2k2%2F1KNR1Pr1%2F8%2F8%20w%20-%20-%2014%2058&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [1VbaA](https://lichess.org/training/1VbaA), rated `1530`.
-The game is `CutTheCheck (1775)` vs `HU11P1-ATON (1777)` at `10+0` time control,
-with themes `endgame, crushing, long, knightEndgame`. You can [view the full game](https://lichess.org/B4ZApMAF),
-and the first solution move is `e7f5`.
+It is `White to move` in puzzle [kRXTP](https://lichess.org/training/kRXTP), rated `1319`.
+The game is `sacchigno (1937)` vs `Zagalica (1909)` at `10+5` time control,
+with themes `endgame, short, advantage, fork`. You can [view the full game](https://lichess.org/llCgBbut),
+and the first solution move is `c3e2`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

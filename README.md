@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=r2qr1k1%2Fp4ppp%2F2pp1n2%2F4p1B1%2F1bB1P1b1%2F2N1R3%2FPPP2PPP%2FR2Q2K1%20w%20-%20-%206%2012&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=8%2F7N%2F3k3P%2F1p1np3%2F1P6%2F1K3p2%2F2P5%2F8%20w%20-%20-%200%2048&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [XelDG](https://lichess.org/training/XelDG), rated `1505`.
-The game is `KarinaGab007 (1807)` vs `keethanhawke (1762)` at `10+0` time control,
-with themes `crushing, short, middlegame`. You can [view the full game](https://lichess.org/iBmSwzbn),
-and the first solution move is `g5f6`.
+It is `White to move` in puzzle [aTyf1](https://lichess.org/training/aTyf1), rated `1554`.
+The game is `pirecauchemar (2053)` vs `camus133 (2109)` at `10+0` time control,
+with themes `endgame, long, knightEndgame, crushing`. You can [view the full game](https://lichess.org/1oZN4Odb),
+and the first solution move is `h7g5`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

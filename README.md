@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=8%2F8%2FkrQ5%2F2p1Pp2%2F2P2P2%2F3pq3%2F6KP%2F8%20w%20-%20-%2013%2052&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r4rk1%2F4qppp%2F1pp1p3%2Fp2nP1N1%2F3PN3%2F8%2FPP3PPP%2FRQ3bK1%20w%20-%20-%200%2017&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [wkNtP](https://lichess.org/training/wkNtP), rated `1328`.
-The game is `phoenix2578 (1862)` vs `Zulfrim (1759)` at `10+0` time control,
-with themes `oneMove, mateIn1, endgame`. You can [view the full game](https://lichess.org/Em77zdE7),
-and the first solution move is `c6a8`.
+It is `White to move` in puzzle [l60t9](https://lichess.org/training/l60t9), rated `1585`.
+The game is `RapidChessPlayer2022 (2013)` vs `Softwarer (1829)` at `7+2` time control,
+with themes `advancedPawn, middlegame, crushing, long, kingsideAttack`. You can [view the full game](https://lichess.org/IigNYXi4),
+and the first solution move is `e4f6`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

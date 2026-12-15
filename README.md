@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=1r2r1k1%2F6pp%2F3bb3%2F4pp2%2F4B2q%2F1P2Q1P1%2FPBP2P1P%2FR4RK1%20b%20-%20-%200%2018&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=6Q1%2F5q2%2F3pk3%2FPp2p3%2F2PnPr2%2F3P3P%2F5P2%2F6RK%20w%20-%20-%206%2040&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [HNXXA](https://lichess.org/training/HNXXA), rated `1436`.
-The game is `britishpawnstar1 (1938)` vs `ethanhadmoves (1983)` at `10+0` time control,
-with themes `advantage, short, middlegame`. You can [view the full game](https://lichess.org/2wz68wCU),
-and the first solution move is `h4e4`.
+It is `White to move` in puzzle [gI76i](https://lichess.org/training/gI76i), rated `1335`.
+The game is `CeZe12 (2012)` vs `Id-ris (2176)` at `5+3` time control,
+with themes `endgame, crushing, long, pin`. You can [view the full game](https://lichess.org/yu8voQqd),
+and the first solution move is `g1g6`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

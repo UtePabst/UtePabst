@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=6Q1%2F5q2%2F3pk3%2FPp2p3%2F2PnPr2%2F3P3P%2F5P2%2F6RK%20w%20-%20-%206%2040&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=2r2b2%2F2r3p1%2F5p1p%2F1kn1pN1P%2FP1R5%2F2R1B3%2F5PP1%2F1K6%20b%20-%20-%200%2052&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [gI76i](https://lichess.org/training/gI76i), rated `1335`.
-The game is `CeZe12 (2012)` vs `Id-ris (2176)` at `5+3` time control,
-with themes `endgame, crushing, long, pin`. You can [view the full game](https://lichess.org/yu8voQqd),
-and the first solution move is `g1g6`.
+It is `Black to move` in puzzle [C22ez](https://lichess.org/training/C22ez), rated `1378`.
+The game is `MightActuallyTry (2633)` vs `Romsta (2576)` at `3+0` time control,
+with themes `exposedKing, queensideAttack, advantage, xRayAttack, long, master, middlegame`. You can [view the full game](https://lichess.org/mtyvazA3),
+and the first solution move is `c5a4`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

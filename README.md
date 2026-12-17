@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=1r5r%2Fpb3p2%2F1q2p1kp%2F3pP1P1%2F2p2PQ1%2FP1P2PK1%2F6P1%2FR7%20w%20-%20-%200%2027&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=4kr2%2F4bp2%2F4bQ2%2F4P3%2F8%2F1r2qN2%2F6PP%2F2RR3K%20w%20-%20-%204%2029&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [SvCZV](https://lichess.org/training/SvCZV), rated `1549`.
-The game is `WSPerch (1610)` vs `VOPAEV (1900)` at `10+0` time control,
-with themes `short, discoveredCheck, epauletteMate, discoveredAttack, endgame, mateIn2`. You can [view the full game](https://lichess.org/erBxMH2J),
-and the first solution move is `g5h6`.
+It is `White to move` in puzzle [8gLK6](https://lichess.org/training/8gLK6), rated `1380`.
+The game is `raulito_becquer (2010)` vs `MMatkun (2027)` at `5+0` time control,
+with themes `middlegame, fork, long, mateIn3, sacrifice`. You can [view the full game](https://lichess.org/169KWNZz),
+and the first solution move is `c1c8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

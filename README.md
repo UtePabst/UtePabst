@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=r3r1k1%2F2pq1p2%2Fp2p3n%2F1p2p3%2F6N1%2FP2P3P%2F1PP3P1%2FR3Q1K1%20w%20-%20-%200%2024&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=4Q3%2F5p2%2F3pN1pk%2Fp3b2p%2F1p2K3%2F4p1PP%2FPP6%2F3r1r2%20w%20-%20-%2016%2048&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [w99UO](https://lichess.org/training/w99UO), rated `1408`.
-The game is `linaguterres (1796)` vs `bayangan11 (2061)` at `8+1` time control,
-with themes `middlegame, short, advantage, fork`. You can [view the full game](https://lichess.org/nuNKeLC5),
-and the first solution move is `g4f6`.
+It is `White to move` in puzzle [PDE7F](https://lichess.org/training/PDE7F), rated `1550`.
+The game is `IvanKolmakov (2199)` vs `AronDubowitsch (1939)` at `10+0` time control,
+with themes `short, endgame, mateIn2`. You can [view the full game](https://lichess.org/PBmsCf6U),
+and the first solution move is `e8f8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

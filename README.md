@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=6k1%2F1b4pp%2Fp3p3%2F1p2q3%2F2p1pr2%2F2P1R1Q1%2FPP1r1PPP%2FR3N1K1%20w%20-%20-%200%2024&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=2rk3r%2FQ4R1p%2F1p1p1p2%2F1q6%2F4P3%2F4KP2%2FPpP2P2%2F7R%20w%20-%20-%200%2031&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [OooaL](https://lichess.org/training/OooaL), rated `1416`.
-The game is `Malalechess (1848)` vs `TechnicalSacrifice (1884)` at `15+10` time control,
-with themes `crushing, short, middlegame`. You can [view the full game](https://lichess.org/XPqmOsRK),
-and the first solution move is `e1f3`.
+It is `White to move` in puzzle [pYMtf](https://lichess.org/training/pYMtf), rated `1305`.
+The game is `STUDENT33 (1811)` vs `enize12 (1821)` at `10+0` time control,
+with themes `mateIn1, oneMove, endgame`. You can [view the full game](https://lichess.org/6pNGyGPh),
+and the first solution move is `a7e7`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

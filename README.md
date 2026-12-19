@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=1r6%2F1p1R1p1p%2F2p2kp1%2Fp3p3%2FP2bP1P1%2F2P3P1%2F1P3PK1%2F3N4%20b%20-%20-%200%2029&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=2k3r1%2F2pn4%2Fp1Nb1p2%2F1p4p1%2F7p%2F2B2P1P%2FPPKR2P1%2F8%20w%20-%20-%204%2031&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [AhdK1](https://lichess.org/training/AhdK1), rated `1599`.
-The game is `BAJOPERFIL (2196)` vs `lokiy47 (2336)` at `3+0` time control,
-with themes `crushing, short, master, endgame`. You can [view the full game](https://lichess.org/UFvMWefw),
-and the first solution move is `f6e6`.
+It is `White to move` in puzzle [St6lk](https://lichess.org/training/St6lk), rated `1348`.
+The game is `Stefanos_k (2071)` vs `mobin1388 (1789)` at `10+0` time control,
+with themes `endgame, crushing, fork, long, sacrifice`. You can [view the full game](https://lichess.org/rZrCS1XW),
+and the first solution move is `d2d6`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

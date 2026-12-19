@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=8%2Fp7%2F1p1p4%2F2pP4%2F2P1pk2%2F1P4rP%2FP4K2%2F4R3%20w%20-%20-%2010%2037&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r3r2k%2Fbpq3pp%2Fp3Q3%2F4Bp2%2F1P4b1%2FP4N2%2F5PPP%2FR4RK1%20w%20-%20-%204%2020&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [Daij9](https://lichess.org/training/Daij9), rated `1508`.
-The game is `sredisnjica (1815)` vs `albaslug (1811)` at `10+0` time control,
-with themes `deflection, endgame, short, crushing, rookEndgame`. You can [view the full game](https://lichess.org/y2mSfhAf),
-and the first solution move is `e1e4`.
+It is `White to move` in puzzle [CX4Ur](https://lichess.org/training/CX4Ur), rated `1521`.
+The game is `sarvarbe (1891)` vs `tkhands (1804)` at `10+5` time control,
+with themes `middlegame, short, crushing`. You can [view the full game](https://lichess.org/JMNmJDox),
+and the first solution move is `e6e8`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

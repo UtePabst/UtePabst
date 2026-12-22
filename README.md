@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=4k3%2FP7%2F2N5%2F1KP5%2F3pP3%2F3Pb2p%2F8%2Fr7%20w%20-%20-%200%2047&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=2r5%2F3k2p1%2F5p2%2F1p2b2p%2Fn2B3P%2F1KPN2P1%2FR4P2%2F8%20b%20-%20-%207%2038&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [wylPu](https://lichess.org/training/wylPu), rated `1486`.
-The game is `Salemhs (1772)` vs `Younes-66 (1795)` at `10+5` time control,
-with themes `endgame, advancedPawn, short, crushing, quietMove, promotion`. You can [view the full game](https://lichess.org/Rle6HK5r),
-and the first solution move is `c6a5`.
+It is `Black to move` in puzzle [ysVrG](https://lichess.org/training/ysVrG), rated `1290`.
+The game is `jordan353 (2418)` vs `magic52 (2327)` at `10+0` time control,
+with themes `endgame, long, crushing, fork`. You can [view the full game](https://lichess.org/8sqP4DEL),
+and the first solution move is `e5d4`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

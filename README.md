@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=8%2F4kppp%2F1R2p3%2F6b1%2F2p1P3%2FP1Pr1BP1%2F1P3K1P%2F8%20b%20-%20-%200%2028&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r3k2r%2F1p4p1%2F1b1qP1b1%2FpP1p1nPp%2FP2NpP2%2F4B3%2F3QBR2%2F2R3K1%20w%20kq%20-%205%2028&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [VrYeV](https://lichess.org/training/VrYeV), rated `1470`.
-The game is `Raznicki (1973)` vs `jbrowning9 (2025)` at `10+0` time control,
-with themes `endgame, short, crushing, fork`. You can [view the full game](https://lichess.org/3cYEgLj0),
-and the first solution move is `g5e3`.
+It is `White to move` in puzzle [nbmt5](https://lichess.org/training/nbmt5), rated `1308`.
+The game is `YYoshigue (1984)` vs `xAKEP228 (2000)` at `10+0` time control,
+with themes `discoveredAttack, advantage, long, middlegame`. You can [view the full game](https://lichess.org/kt3UQ19k),
+and the first solution move is `d4f5`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=8%2FP7%2F1r3p1p%2F1Pkb1Pp1%2F6PP%2F6K1%2F4B3%2F8%20w%20-%20-%203%2038&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=5r1k%2F1p5p%2Fp4q2%2F5r2%2F2RQ4%2F8%2FP7%2F5R1K%20w%20-%20-%200%2041&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [bc3G3](https://lichess.org/training/bc3G3), rated `1301`.
-The game is `tommat8 (1656)` vs `BlunderMaster5000 (1715)` at `5+3` time control,
-with themes `endgame, advancedPawn, crushing, long, promotion`. You can [view the full game](https://lichess.org/UR7Q74Uh),
-and the first solution move is `e2f3`.
+It is `White to move` in puzzle [k86mB](https://lichess.org/training/k86mB), rated `1481`.
+The game is `Nightking02 (2232)` vs `WAILLAS (2116)` at `10+5` time control,
+with themes `endgame, short, crushing, skewer, pin`. You can [view the full game](https://lichess.org/eXwlJmHV),
+and the first solution move is `f1f5`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

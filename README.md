@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=r3k2r%2Fq4ppp%2Fp7%2F1p1QP3%2F1P6%2F8%2FP4nPP%2FR1B2RK1%20b%20kq%20-%205%2022&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=8%2FP7%2F1r3p1p%2F1Pkb1Pp1%2F6PP%2F6K1%2F4B3%2F8%20w%20-%20-%203%2038&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [TQjyb](https://lichess.org/training/TQjyb), rated `1408`.
-The game is `Myxolov (1629)` vs `quasi9203 (1778)` at `3+0` time control,
-with themes `middlegame, long, mateIn3, sacrifice, doubleCheck, kingsideAttack, smotheredMate`. You can [view the full game](https://lichess.org/uN7GoGgD),
-and the first solution move is `f2h3`.
+It is `White to move` in puzzle [bc3G3](https://lichess.org/training/bc3G3), rated `1301`.
+The game is `tommat8 (1656)` vs `BlunderMaster5000 (1715)` at `5+3` time control,
+with themes `endgame, advancedPawn, crushing, long, promotion`. You can [view the full game](https://lichess.org/UR7Q74Uh),
+and the first solution move is `e2f3`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

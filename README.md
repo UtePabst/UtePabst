@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=6k1%2F5pp1%2F4p2p%2F4N2P%2Fp1KP4%2Fb1n2Q2%2FP1q2PP1%2F8%20w%20-%20-%200%2038&color=white" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=r5k1%2F2p3b1%2Fp6p%2F1p3p2%2F5N2%2F2PP1b1q%2FPPB2P1P%2FR2Q1RK1%20b%20-%20-%200%2022&color=black" alt="Lichess puzzle board" width="360" />
 
-It is `White to move` in puzzle [KhQgi](https://lichess.org/training/KhQgi), rated `1457`.
-The game is `td07090 (1885)` vs `Overgr0wn (1973)` at `10+0` time control,
-with themes `veryLong, advantage, endgame`. You can [view the full game](https://lichess.org/EjlvemKy),
-and the first solution move is `f3f7`.
+It is `Black to move` in puzzle [EvBX5](https://lichess.org/training/EvBX5), rated `1372`.
+The game is `Ilyas-Cabbarov (1811)` vs `Battlebratwurst (1797)` at `10+5` time control,
+with themes `mateIn2, middlegame, short, fork`. You can [view the full game](https://lichess.org/wZcAip5G),
+and the first solution move is `h3g4`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)

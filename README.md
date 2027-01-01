@@ -1,10 +1,10 @@
 ♟️ Random Lichess Puzzle
 
-<img src="https://lichess1.org/export/fen.gif?fen=2k3rr%2Fpp3p2%2F2b2P2%2F2QB4%2F5B1p%2F2P4q%2FPP4P1%2FR4RK1%20b%20-%20-%202%2023&color=black" alt="Lichess puzzle board" width="360" />
+<img src="https://lichess1.org/export/fen.gif?fen=8%2Fpp4pp%2F5p1k%2F3p4%2FP2q1PP1%2F1P2p3%2F7P%2F5Q1K%20w%20-%20-%200%2031&color=white" alt="Lichess puzzle board" width="360" />
 
-It is `Black to move` in puzzle [4Fea4](https://lichess.org/training/4Fea4), rated `1449`.
-The game is `sachamav (1729)` vs `Zer0oC0ol (1719)` at `3+2` time control,
-with themes `mateIn2, middlegame, short, kingsideAttack`. You can [view the full game](https://lichess.org/f2zR8BJv),
-and the first solution move is `g8g2`.
+It is `White to move` in puzzle [U0rVj](https://lichess.org/training/U0rVj), rated `1458`.
+The game is `Aidin_MN (1740)` vs `WESLEY_MCS (2103)` at `3+0` time control,
+with themes `short, endgame, queenEndgame, mateIn2`. You can [view the full game](https://lichess.org/3G6LFWwo),
+and the first solution move is `f1h3`.
 
 Puzzle requested from [Lichess API](https://lichess.org/api#tag/Puzzles/operation/apiPuzzleNext)
